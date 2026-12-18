@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grandma's Card Table</title>
+<link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+<main id="stage" aria-label="Grandma's Card Table: a trick-taking card game against Grandma and her cat Biscuit">
+  <div id="kitchen"></div>
+
+  <header id="scoreboard">
+    <div class="score you"><span class="who">YOU</span><strong id="scoreYou">0</strong><span class="unit">biscuits</span></div>
+    <div id="matchInfo">
+      <div id="handLabel">Hand 1 of 2</div>
+      <div id="trickPips" aria-label="Tricks won"></div>
+      <div id="callLabel">Call your tricks!</div>
+    </div>
+    <div class="score gran"><span class="who">GRANDMA</span><strong id="scoreGran">0</strong><span class="unit">biscuits</span></div>
+    <div id="tools">
+      <button id="helpBtn" type="button" title="How to play (H)">? Help</button>
+      <button id="soundBtn" type="button" title="Sound on/off (M)">Sound: on</button>
+      <button id="restartBtn" type="button" title="Restart match (R)">Restart</button>
+    </div>
+  </header>
+
+  <section id="grandmaBox">
+    <div id="grandma"></div>
+    <div id="bubble">Sit down, dear. Tea's hot, cards are shuffled.</div>
+  </section>
+
+  <section id="catBox">
+    <div id="cat"></div>
+    <div id="catLabel">Biscuit keeps score</div>
+  </section>
+
+  <section id="oppZone">
+    <div id="oppLabel">Grandma's hand</div>
+    <div id="oppHand"></div>
+  </section>
+
+  <section id="table">
+    <div id="deckBox">
+      <div id="trumpCard"></div>
+      <div id="trumpLabel">Trump</div>
+    </div>
+    <div id="trickSlots">
+      <div class="slot" id="slotGran"><span class="slotName">Grandma</span><div class="slotCard"></div></div>
+      <div id="vsBadge">VS</div>
+      <div class="slot" id="slotYou"><span class="slotName">You</span><div class="slotCard"></div></div>
+    </div>
+    <div id="jarBox">
+      <div id="jar"></div>
+      <div id="jarLabel">Trick pot<br><strong id="potLabel">10</strong></div>
+    </div>
+  </section>
+
+  <div id="message">Your move, dear.</div>
+
+  <section id="playerZone">
+    <div id="playerLabel">Your hand <span id="keysHint">← → choose · Enter play · H help · M sound</span></div>
+    <div id="playerHand"></div>
+  </section>
+
+  <div id="overlay"></div>
+  <div id="confetti"></div>
+  <p id="status" role="status" aria-live="polite"></p>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
